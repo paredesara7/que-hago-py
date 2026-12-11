@@ -66,13 +66,8 @@ export default function App() {
           <p className="mb-2 text-xs font-black uppercase tracking-[0.22em] text-[#0038a8]">
             ¿Estás tekorei?
           </p>
-          <h1 className="flex items-center justify-center gap-3 text-4xl font-black tracking-tight sm:text-5xl">
+          <h1 className="text-4xl font-black tracking-tight text-center sm:text-5xl">
             ¿Qué hago?
-            <img
-              src="/paraguay.svg"
-              alt="Bandera de Paraguay"
-              className="h-7 w-auto drop-shadow-sm sm:h-8"
-            />
           </h1>
         </header>
 
