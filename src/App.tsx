@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 const actividades = [
-  "Hacé chipa guasú",
+  "Hacé chipa guazú",
   "Leé un mito guaraní",
   "Tomá tereré con alguien",
   "Caminá en la plaza (solo si hay gente, no quiero que te pase nada)",
@@ -24,9 +24,11 @@ const actividades = [
   "Ponete protector solar",
   "Mirá una serie nueva",
   "Mirá una película",
-  "No hagas trama: hacé lo primero que se te ocurra",
+  "No hagas trampa: hacé lo primero que te salió",
   "Aprendé palabras nuevas en guaraní",
   "Aprendé palabras cortas en inglés",
+  "Busca cafeterías en tu ciudad y probá ir, no seas tímidx",
+  "Tomá un curso random de algo que te interese",
   "Prepará a tu mascota para un paseo. Si no tenés mascota, paseate vos mismo :v",
 ];
 export default function App() {
@@ -117,7 +119,7 @@ export default function App() {
         </div>
 
         <p className="mt-7 text-center text-sm font-bold text-slate-500">
-          Hecho para romper la rutina
+          Hecho pa' romper la rutina
         </p>
       </section>
     </main>
